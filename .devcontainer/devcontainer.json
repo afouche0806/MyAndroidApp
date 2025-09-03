@@ -1,0 +1,27 @@
+
+{
+  "name": "Android Dev Container",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.java-pack",
+        "vscjava.vscode-gradle",
+        "kotlin-lang.kotlin",
+        "fwcd.kotlin"
+      ]
+    }
+  },
+  "forwardPorts": [
+    8081,
+    5037
+  ],
+  "runArgs": [
+    "--privileged",
+    "-v",
+    "/dev/bus/usb:/dev/bus/usb"
+  ],
+  "remoteUser": "vscode"
+}
